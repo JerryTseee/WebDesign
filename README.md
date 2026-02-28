@@ -8,3 +8,5 @@
 - run command on terminal: npm install
 - run command on terminal: npm run dev
 - then you can open the local web
+  
+coding with V0 and Wangpok Tse
