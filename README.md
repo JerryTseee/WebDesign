@@ -1,0 +1,6 @@
+- after download the zip file
+- unzip the file
+- cd to the directory
+- run command on terminal: npm install
+- run command on terminal: npm run dev
+- then you can open the local web
